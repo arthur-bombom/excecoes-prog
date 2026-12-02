@@ -11,7 +11,6 @@ export default abstract class Item {
         this.devolucaoPrevista = null;
     }
 
-    // Cada tipo de item define o seu próprio prazo e o seu nome (polimorfismo)
     public abstract getPrazoMaximoDias(): number;
     public abstract getTipo(): string;
 
