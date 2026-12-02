@@ -45,7 +45,6 @@ export default class Leitor {
         return emprestimo;
     }
 
-    // Devolve o item e retorna o valor da multa (0 se estiver no prazo)
     public devolver(emprestimo: Emprestimo, dataDevolucao: Date): number {
         if (!emprestimo.estaAtivo()) {
             return 0;
